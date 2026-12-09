@@ -1,0 +1,5067 @@
+[
+  {
+    "level": 4,
+    "name": "Corner Spire",
+    "colorHex": "#7C3AED",
+    "original": {
+      "blockCount": 10,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis Z at (0,0) has 3 blocks pointing 'backward' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 10,
+      "layout": [
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (2,0,0) dir: backward -> down",
+        "Block (1,0,0) dir: backward -> right",
+        "Block (1,0,1) dir: backward -> forward",
+        "Block (0,2,0) dir: right -> forward",
+        "Block (0,0,2) dir: right -> up",
+        "Block (0,1,0) dir: left -> down",
+        "Block (0,2,1) dir: up -> backward",
+        "Block (0,0,1) dir: up -> forward",
+        "Block (0,1,1) dir: forward -> up"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "name": "Gateway Arch",
+    "colorHex": "#0D9488",
+    "original": {
+      "blockCount": 12,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 12,
+      "layout": [
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (1,2,0) dir: backward -> forward",
+        "Block (1,1,1) dir: backward -> up",
+        "Block (0,2,0) dir: backward -> right",
+        "Block (1,0,1) dir: backward -> up",
+        "Block (-1,2,0) dir: up -> right",
+        "Block (1,1,0) dir: up -> backward",
+        "Block (-1,1,1) dir: up -> backward",
+        "Block (1,0,0) dir: backward -> down",
+        "Block (-1,0,1) dir: backward -> left",
+        "Block (-1,1,0) dir: backward -> up",
+        "Block (0,0,0) dir: backward -> down",
+        "Block (-1,0,0) dir: up -> right"
+      ]
+    }
+  },
+  {
+    "level": 6,
+    "name": "Mini Pyramid",
+    "colorHex": "#DC2626",
+    "original": {
+      "blockCount": 14,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (0,-1) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis Y at (0,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 14,
+      "layout": [
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (0,0,-1) dir: forward -> right",
+        "Block (-1,0,-1) dir: forward -> right",
+        "Block (1,0,0) dir: left -> forward",
+        "Block (-1,0,0) dir: up -> down",
+        "Block (1,1,0) dir: right -> down",
+        "Block (0,0,0) dir: backward -> forward",
+        "Block (-1,1,0) dir: left -> backward",
+        "Block (0,1,0) dir: right -> up",
+        "Block (-1,0,1) dir: backward -> forward",
+        "Block (0,0,1) dir: up -> left",
+        "Block (0,1,1) dir: up -> down"
+      ]
+    }
+  },
+  {
+    "level": 7,
+    "name": "The 3D Cross",
+    "colorHex": "#D97706",
+    "original": {
+      "blockCount": 15,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 15,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (0,0,-2) dir: forward -> down",
+        "Block (0,0,2) dir: forward -> up",
+        "Block (-1,0,0) dir: left -> down",
+        "Block (0,0,1) dir: up -> backward",
+        "Block (0,0,-1) dir: backward -> forward",
+        "Block (0,0,0) dir: backward -> forward",
+        "Block (-1,1,0) dir: forward -> left",
+        "Block (0,1,1) dir: left -> down",
+        "Block (-1,2,0) dir: up -> left",
+        "Block (0,1,-1) dir: right -> left",
+        "Block (1,1,0) dir: backward -> right",
+        "Block (0,2,0) dir: up -> right",
+        "Block (0,1,0) dir: up -> backward"
+      ]
+    }
+  },
+  {
+    "level": 8,
+    "name": "Spiral Steps",
+    "colorHex": "#4F46E5",
+    "original": {
+      "blockCount": 16,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "right"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis Y at (0,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 16,
+      "layout": [
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "right"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (1,1,1) dir: forward -> backward",
+        "Block (1,3,0) dir: forward -> up",
+        "Block (0,3,0) dir: left -> right",
+        "Block (-1,0,1) dir: down -> backward",
+        "Block (1,1,0) dir: left -> up",
+        "Block (0,0,0) dir: up -> down",
+        "Block (1,0,-1) dir: right -> forward",
+        "Block (-1,0,0) dir: backward -> left",
+        "Block (0,2,0) dir: backward -> up",
+        "Block (0,0,-1) dir: up -> right",
+        "Block (-1,2,0) dir: left -> down",
+        "Block (-1,0,-1) dir: forward -> backward",
+        "Block (0,1,0) dir: up -> left"
+      ]
+    }
+  },
+  {
+    "level": 9,
+    "name": "Hollow Frame",
+    "colorHex": "#0284C7",
+    "original": {
+      "blockCount": 16,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (1,1) has 3 blocks pointing 'forward' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 16,
+      "layout": [
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (1,1,1) dir: forward -> backward",
+        "Block (0,1,1) dir: up -> right",
+        "Block (-1,1,1) dir: forward -> right",
+        "Block (1,1,0) dir: forward -> backward",
+        "Block (-1,0,1) dir: up -> left",
+        "Block (-1,1,0) dir: forward -> right",
+        "Block (1,0,0) dir: left -> down",
+        "Block (-1,0,0) dir: right -> backward",
+        "Block (0,1,-1) dir: left -> forward",
+        "Block (-1,1,-1) dir: right -> left",
+        "Block (1,0,-1) dir: forward -> backward",
+        "Block (0,0,-1) dir: forward -> up",
+        "Block (-1,0,-1) dir: forward -> down"
+      ]
+    }
+  },
+  {
+    "level": 10,
+    "name": "Twin Towers",
+    "colorHex": "#DB2777",
+    "original": {
+      "blockCount": 18,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (0,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (1,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (-1,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (1,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 18,
+      "layout": [
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (1,0,1) dir: up -> right",
+        "Block (1,1,1) dir: forward -> down",
+        "Block (1,2,1) dir: up -> down",
+        "Block (1,2,0) dir: up -> backward",
+        "Block (0,0,1) dir: up -> right",
+        "Block (0,2,1) dir: up -> right",
+        "Block (-1,0,1) dir: backward -> left",
+        "Block (-1,0,0) dir: up -> backward",
+        "Block (-1,2,0) dir: up -> left",
+        "Block (-1,1,0) dir: backward -> down",
+        "Block (0,2,0) dir: up -> left",
+        "Block (0,1,1) dir: up -> down",
+        "Block (0,1,0) dir: up -> right"
+      ]
+    }
+  },
+  {
+    "level": 11,
+    "name": "Castle Ramparts",
+    "colorHex": "#16A34A",
+    "original": {
+      "blockCount": 20,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (0,0) has 4 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (1,0) has 5 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (-2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (2,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 20,
+      "layout": [
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (2,0,0) dir: up -> forward",
+        "Block (2,0,1) dir: up -> forward",
+        "Block (2,1,0) dir: backward -> down",
+        "Block (1,0,0) dir: up -> right",
+        "Block (-2,0,0) dir: up -> down",
+        "Block (2,2,0) dir: left -> right",
+        "Block (1,0,1) dir: forward -> up",
+        "Block (-1,0,0) dir: backward -> left",
+        "Block (-2,0,1) dir: forward -> backward",
+        "Block (1,1,0) dir: up -> backward",
+        "Block (-2,1,0) dir: up -> down",
+        "Block (0,0,1) dir: up -> right",
+        "Block (-1,0,1) dir: up -> forward",
+        "Block (-1,1,0) dir: forward -> left",
+        "Block (-2,2,0) dir: up -> left",
+        "Block (-1,2,0) dir: forward -> backward"
+      ]
+    }
+  },
+  {
+    "level": 12,
+    "name": "The Vault Core",
+    "colorHex": "#9333EA",
+    "original": {
+      "blockCount": 21,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (1,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 21,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (-1,0,-1) dir: forward -> down",
+        "Block (0,0,-1) dir: up -> left",
+        "Block (1,0,-1) dir: forward -> left",
+        "Block (-1,0,0) dir: up -> forward",
+        "Block (1,0,0) dir: up -> forward",
+        "Block (-1,1,-1) dir: forward -> down",
+        "Block (-1,0,1) dir: forward -> backward",
+        "Block (0,1,-1) dir: left -> right",
+        "Block (-1,1,0) dir: up -> forward",
+        "Block (1,1,0) dir: up -> down",
+        "Block (0,2,-1) dir: up -> right",
+        "Block (-1,2,0) dir: forward -> backward",
+        "Block (1,1,1) dir: right -> up",
+        "Block (0,1,1) dir: left -> down",
+        "Block (0,2,0) dir: forward -> left",
+        "Block (0,1,0) dir: forward -> up"
+      ]
+    }
+  },
+  {
+    "level": 13,
+    "name": "The Ziggurat",
+    "colorHex": "#E11D48",
+    "original": {
+      "blockCount": 22,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Face Connectivity Failed: 3 components found (all blocks must connect via complete shared faces)",
+        "Axis X at (0,-1) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis X at (0,1) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,1) has 3 blocks pointing 'backward' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 22,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "Bridge outer tip (-2,0,0) -> (-1,0,0)",
+        "Bridge outer tip (2,0,0) -> (1,0,0)"
+      ],
+      "directionalChanges": [
+        "Block (0,0,2) dir: left -> right",
+        "Block (0,0,-2) dir: right -> down",
+        "Block (1,0,1) dir: forward -> backward",
+        "Block (-1,0,1) dir: backward -> left",
+        "Block (0,0,1) dir: forward -> right",
+        "Block (-1,0,-1) dir: forward -> down",
+        "Block (0,0,-1) dir: backward -> forward",
+        "Block (0,2,1) dir: down -> up",
+        "Block (0,1,1) dir: left -> down",
+        "Block (1,1,1) dir: right -> left",
+        "Block (-1,2,0) dir: backward -> left",
+        "Block (-1,1,0) dir: left -> up",
+        "Block (1,2,0) dir: right -> forward",
+        "Block (0,2,0) dir: up -> right",
+        "Block (-1,1,-1) dir: up -> backward",
+        "Block (0,1,-1) dir: up -> left",
+        "Block (0,1,0) dir: backward -> down"
+      ]
+    }
+  },
+  {
+    "level": 14,
+    "name": "Diamond Lattice",
+    "colorHex": "#0891B2",
+    "original": {
+      "blockCount": 23,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Face Connectivity Failed: 4 components found (all blocks must connect via complete shared faces)",
+        "Axis X at (0,-1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,-1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Z at (0,2) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 23,
+      "layout": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "Bridge tip (-2,0,0) -> (-1,0,0)",
+        "Bridge tip (2,0,0) -> (1,0,0)",
+        "Bridge tip (0,0,2) -> (0,1,2)"
+      ],
+      "directionalChanges": [
+        "Block (0,0,-2) dir: forward -> down",
+        "Block (0,2,-1) dir: up -> forward",
+        "Block (1,1,-1) dir: up -> forward",
+        "Block (1,2,0) dir: right -> up",
+        "Block (1,0,-1) dir: right -> up",
+        "Block (0,1,-1) dir: up -> right",
+        "Block (-1,1,-1) dir: forward -> right",
+        "Block (0,2,0) dir: up -> right",
+        "Block (1,0,0) dir: up -> forward",
+        "Block (-1,0,-1) dir: up -> down",
+        "Block (-1,2,0) dir: up -> left",
+        "Block (0,2,1) dir: up -> left",
+        "Block (0,1,2) dir: forward -> backward",
+        "Block (-1,0,0) dir: backward -> left",
+        "Block (1,0,1) dir: up -> down",
+        "Block (0,0,0) dir: up -> right",
+        "Block (0,1,1) dir: up -> backward",
+        "Block (-1,1,1) dir: up -> right",
+        "Block (-1,0,1) dir: up -> forward"
+      ]
+    }
+  },
+  {
+    "level": 15,
+    "name": "Skybridge Hub",
+    "colorHex": "#CA8A04",
+    "original": {
+      "blockCount": 24,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (1,0) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis X at (2,-1) has 5 blocks pointing 'forward' (max 2 allowed)",
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 24,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": -2,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "right"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (-2,0,0) dir: left -> down",
+        "Block (-2,0,-1) dir: left -> backward",
+        "Block (-2,1,0) dir: left -> down",
+        "Block (-2,3,0) dir: forward -> left",
+        "Block (-2,1,-1) dir: up -> backward",
+        "Block (0,0,0) dir: right -> forward",
+        "Block (-1,1,0) dir: right -> left",
+        "Block (-1,2,-1) dir: right -> left",
+        "Block (2,0,-1) dir: forward -> backward",
+        "Block (2,1,0) dir: up -> down",
+        "Block (0,2,0) dir: up -> left",
+        "Block (2,1,-1) dir: backward -> forward",
+        "Block (2,2,0) dir: backward -> right",
+        "Block (0,1,0) dir: backward -> up",
+        "Block (1,1,0) dir: forward -> right",
+        "Block (2,2,-1) dir: forward -> down",
+        "Block (2,3,-1) dir: forward -> backward",
+        "Block (0,2,-1) dir: up -> forward",
+        "Block (1,2,-1) dir: down -> right"
+      ]
+    }
+  },
+  {
+    "level": 16,
+    "name": "The Citadel",
+    "colorHex": "#6366F1",
+    "original": {
+      "blockCount": 26,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": -2,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": -2,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 2,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Face Connectivity Failed: 5 components found (all blocks must connect via complete shared faces)",
+        "Axis X at (0,-1) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis X at (0,1) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,0) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 26,
+      "layout": [
+        {
+          "x": -1,
+          "y": 1,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 2,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 2,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -2,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -2,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -2,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "Bastion (-2,y,-2) -> (-1,y,-2)",
+        "Bastion (2,y,-2) -> (1,y,-2)",
+        "Bastion (-2,y,2) -> (-1,y,2)",
+        "Bastion (2,y,2) -> (1,y,2)",
+        "Bastion (-2,y,-2) -> (-1,y,-2)",
+        "Bastion (2,y,-2) -> (1,y,-2)",
+        "Bastion (-2,y,2) -> (-1,y,2)",
+        "Bastion (2,y,2) -> (1,y,2)"
+      ],
+      "directionalChanges": [
+        "Block (-1,1,2) dir: left -> backward",
+        "Block (-1,0,2) dir: right -> up",
+        "Block (1,0,2) dir: right -> up",
+        "Block (0,3,0) dir: forward -> left",
+        "Block (-1,0,1) dir: forward -> backward",
+        "Block (-1,2,0) dir: backward -> forward",
+        "Block (0,1,1) dir: backward -> right",
+        "Block (0,3,-1) dir: forward -> backward",
+        "Block (0,0,1) dir: forward -> down",
+        "Block (0,2,0) dir: forward -> left",
+        "Block (-1,1,0) dir: left -> up",
+        "Block (-1,0,0) dir: backward -> down",
+        "Block (1,2,0) dir: backward -> forward",
+        "Block (-1,0,-2) dir: left -> up",
+        "Block (1,0,0) dir: backward -> up",
+        "Block (0,1,0) dir: up -> backward",
+        "Block (0,1,-1) dir: up -> forward",
+        "Block (0,0,-1) dir: up -> left",
+        "Block (1,1,-2) dir: up -> backward",
+        "Block (1,0,-2) dir: up -> down",
+        "Block (1,0,-1) dir: up -> left"
+      ]
+    }
+  },
+  {
+    "level": 17,
+    "name": "3D Labyrinth",
+    "colorHex": "#059669",
+    "original": {
+      "blockCount": 28,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (0,1) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Z at (0,2) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 28,
+      "layout": [
+        {
+          "x": 2,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -2,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (2,0,-1) dir: left -> down",
+        "Block (-2,0,-1) dir: forward -> down",
+        "Block (-1,0,-1) dir: forward -> left",
+        "Block (0,0,-1) dir: right -> left",
+        "Block (2,0,1) dir: left -> forward",
+        "Block (-2,0,1) dir: backward -> forward",
+        "Block (-1,1,-1) dir: backward -> up",
+        "Block (1,1,-1) dir: right -> down",
+        "Block (-2,1,0) dir: down -> left",
+        "Block (0,1,-1) dir: left -> right",
+        "Block (2,2,0) dir: forward -> up",
+        "Block (0,2,-1) dir: backward -> down",
+        "Block (-2,2,0) dir: backward -> up",
+        "Block (0,0,1) dir: left -> backward",
+        "Block (1,1,0) dir: left -> forward",
+        "Block (1,2,0) dir: up -> backward",
+        "Block (-1,2,0) dir: up -> left",
+        "Block (0,2,0) dir: up -> right",
+        "Block (1,1,1) dir: up -> forward",
+        "Block (0,1,1) dir: up -> down",
+        "Block (-1,1,1) dir: left -> backward",
+        "Block (0,2,1) dir: right -> forward"
+      ]
+    }
+  },
+  {
+    "level": 18,
+    "name": "Helical Spire",
+    "colorHex": "#C026D3",
+    "original": {
+      "blockCount": 29,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 1,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (3,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,-1) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis Y at (1,0) has 3 blocks pointing 'right' (max 2 allowed)",
+        "Axis Y at (0,1) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis Y at (-1,0) has 3 blocks pointing 'left' (max 2 allowed)",
+        "Axis Z at (0,3) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 29,
+      "layout": [
+        {
+          "x": 1,
+          "y": 3,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 3,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (1,3,1) dir: forward -> backward",
+        "Block (0,3,1) dir: forward -> right",
+        "Block (1,3,0) dir: right -> backward",
+        "Block (1,2,1) dir: right -> up",
+        "Block (0,2,1) dir: backward -> up",
+        "Block (0,3,0) dir: left -> right",
+        "Block (-1,0,1) dir: left -> down",
+        "Block (1,1,1) dir: forward -> up",
+        "Block (-1,3,0) dir: forward -> left",
+        "Block (-1,1,1) dir: right -> down",
+        "Block (0,1,1) dir: right -> up",
+        "Block (1,0,0) dir: backward -> down",
+        "Block (1,2,0) dir: left -> forward",
+        "Block (0,3,-1) dir: forward -> left",
+        "Block (1,1,0) dir: backward -> up",
+        "Block (-1,1,0) dir: left -> right",
+        "Block (0,2,0) dir: up -> backward",
+        "Block (1,0,-1) dir: up -> forward",
+        "Block (-1,2,-1) dir: up -> left",
+        "Block (0,2,-1) dir: up -> forward",
+        "Block (-1,0,-1) dir: up -> down",
+        "Block (0,0,-1) dir: up -> left",
+        "Block (-1,1,-1) dir: up -> forward",
+        "Block (1,1,-1) dir: up -> backward"
+      ]
+    }
+  },
+  {
+    "level": 19,
+    "name": "Rubik's Matrix",
+    "colorHex": "#F97316",
+    "original": {
+      "blockCount": 30,
+      "layout": [
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 2,
+          "direction": "backward"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Axis X at (2,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (1,-1) has 3 blocks pointing 'right' (max 2 allowed)",
+        "Axis Y at (-1,1) has 3 blocks pointing 'left' (max 2 allowed)",
+        "Axis Z at (-1,1) has 3 blocks pointing 'left' (max 2 allowed)",
+        "Axis Z at (1,1) has 3 blocks pointing 'right' (max 2 allowed)",
+        "Axis Z at (0,2) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 30,
+      "layout": [
+        {
+          "x": 0,
+          "y": 1,
+          "z": 2,
+          "direction": "right"
+        },
+        {
+          "x": -2,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "down"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "None (Coordinates 100% preserved)"
+      ],
+      "directionalChanges": [
+        "Block (0,1,2) dir: forward -> right",
+        "Block (-2,1,0) dir: forward -> left",
+        "Block (-1,2,1) dir: right -> backward",
+        "Block (-1,0,1) dir: left -> backward",
+        "Block (0,0,1) dir: right -> left",
+        "Block (0,2,1) dir: left -> up",
+        "Block (-1,1,0) dir: backward -> left",
+        "Block (-1,2,0) dir: left -> up",
+        "Block (-1,0,0) dir: forward -> up",
+        "Block (1,0,1) dir: right -> down",
+        "Block (1,2,1) dir: left -> right",
+        "Block (1,1,1) dir: right -> left",
+        "Block (0,2,0) dir: left -> backward",
+        "Block (-1,2,-1) dir: right -> forward",
+        "Block (-1,0,-1) dir: forward -> down",
+        "Block (-1,1,-1) dir: up -> forward",
+        "Block (2,1,0) dir: right -> forward",
+        "Block (1,0,0) dir: up -> down",
+        "Block (1,1,0) dir: up -> right",
+        "Block (0,0,-1) dir: left -> forward",
+        "Block (0,2,-1) dir: up -> backward",
+        "Block (0,1,-2) dir: backward -> down",
+        "Block (1,0,-1) dir: forward -> left",
+        "Block (1,2,-1) dir: backward -> down"
+      ]
+    }
+  },
+  {
+    "level": 20,
+    "name": "Master Monolith",
+    "colorHex": "#2563EB",
+    "original": {
+      "blockCount": 32,
+      "layout": [
+        {
+          "x": -2,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": -2,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": 0,
+          "direction": "backward"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "z": -1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -2,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -2,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -2,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "up"
+        }
+      ],
+      "valid": false,
+      "errors": [
+        "Face Connectivity Failed: 4 components found (all blocks must connect via complete shared faces)",
+        "Axis X at (0,-2) has 3 blocks pointing 'right' (max 2 allowed)",
+        "Axis X at (0,2) has 3 blocks pointing 'left' (max 2 allowed)",
+        "Axis X at (1,-1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (1,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (1,1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis X at (2,1) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis X at (3,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Y at (0,0) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Z at (-2,0) has 3 blocks pointing 'forward' (max 2 allowed)",
+        "Axis Z at (2,0) has 3 blocks pointing 'backward' (max 2 allowed)",
+        "Axis Z at (-1,1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Z at (0,1) has 3 blocks pointing 'up' (max 2 allowed)",
+        "Axis Z at (1,1) has 3 blocks pointing 'up' (max 2 allowed)"
+      ]
+    },
+    "remediated": {
+      "blockCount": 32,
+      "layout": [
+        {
+          "x": 0,
+          "y": 3,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": -1,
+          "y": 3,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "z": 0,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -2,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -2,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 0,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": -1,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": -1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 1,
+          "z": 1,
+          "direction": "backward"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 1,
+          "direction": "down"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": -1,
+          "direction": "forward"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 2,
+          "direction": "left"
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "z": 1,
+          "direction": "right"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 0,
+          "direction": "down"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 2,
+          "direction": "backward"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": -1,
+          "direction": "up"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "z": 1,
+          "direction": "forward"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "direction": "right"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 0,
+          "direction": "up"
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "z": 1,
+          "direction": "left"
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "structuralChanges": [
+        "Perimeter wall (-2,y,z) -> (-1,y,z)",
+        "Perimeter wall (-2,y,z) -> (-1,y,z)",
+        "Perimeter wall (-2,y,z) -> (-1,y,z)",
+        "Perimeter wall (2,y,z) -> (1,y,z)",
+        "Perimeter wall (2,y,z) -> (1,y,z)",
+        "Perimeter wall (2,y,z) -> (1,y,z)"
+      ],
+      "directionalChanges": [
+        "Block (0,3,-1) dir: forward -> left",
+        "Block (0,3,0) dir: forward -> left",
+        "Block (1,3,0) dir: backward -> right",
+        "Block (0,1,-2) dir: backward -> up",
+        "Block (-1,2,-1) dir: backward -> up",
+        "Block (-1,2,1) dir: right -> forward",
+        "Block (-1,0,-2) dir: right -> down",
+        "Block (1,2,-1) dir: right -> left",
+        "Block (0,2,0) dir: left -> up",
+        "Block (0,2,1) dir: left -> backward",
+        "Block (1,2,1) dir: left -> forward",
+        "Block (0,0,-2) dir: up -> down",
+        "Block (1,0,-2) dir: up -> right",
+        "Block (-1,1,0) dir: up -> forward",
+        "Block (0,1,-1) dir: up -> left",
+        "Block (1,1,-1) dir: up -> right",
+        "Block (-1,1,1) dir: up -> backward",
+        "Block (-1,0,2) dir: up -> backward",
+        "Block (0,1,1) dir: up -> down",
+        "Block (0,0,2) dir: up -> left",
+        "Block (1,1,1) dir: forward -> right",
+        "Block (-1,0,0) dir: forward -> down",
+        "Block (1,0,2) dir: up -> backward",
+        "Block (1,0,-1) dir: forward -> up",
+        "Block (-1,0,1) dir: up -> forward",
+        "Block (0,1,0) dir: up -> right",
+        "Block (1,0,1) dir: up -> left"
+      ]
+    }
+  }
+]
